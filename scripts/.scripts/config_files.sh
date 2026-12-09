@@ -15,6 +15,7 @@ configs=(
   "zsh:$HOME/dotfiles/zsh/.zshrc"
   "yazi:$HOME/dotfiles/yazi/.config/yazi/keymap.toml"
   "ghostty:$HOME/dotfiles/ghostty/.config/ghostty/config"
+  "sioyek:$HOME/dotfiles/sioyek/.config/sioyek/"
 )
 
 configs=$(printf '%s\n' "${configs[@]}")

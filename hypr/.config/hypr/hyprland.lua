@@ -15,7 +15,7 @@ local screenshot = scriptsDir .. "/screenshot"
 local lock = scriptsDir .. "/lockscreen"
 local colorpicker = scriptsDir .. "/colorpicker"
 local wofi_beats = scriptsDir .. "/wofi-beats"
-local files = "pcmanfm"
+local files = localBin .. "/strata"
 local browser = "brave-origin"
 local editor = "nvim"
 -- NOTE: the old config referenced $alt but never defined it; added here so
@@ -26,8 +26,18 @@ local alt = "ALT"
 -- MONITOR CONFIG --
 -------------------
 hl.monitor({ output = "DP-3", mode = "1920x1080@60", position = "0x0", scale = 1 })
-hl.monitor({ output = "HDMI-A-1", mode = "1920x1080@60", position = "1920x0", scale = 1 })
+-- hl.monitor({ output = "HDMI-A-1", mode = "1920x1080@60", position = "1920x0", scale = 1 })
 hl.monitor({ output = "", mode = "preferred", position = "auto", scale = "auto" })
+
+-- hl.workspace_rule({ workspace = "1", monitor = "DP-3" })
+-- hl.workspace_rule({ workspace = "2", monitor = "DP-3" })
+-- hl.workspace_rule({ workspace = "3", monitor = "DP-3" })
+-- hl.workspace_rule({ workspace = "4", monitor = "DP-3" })
+-- hl.workspace_rule({ workspace = "5", monitor = "DP-3" })
+-- hl.workspace_rule({ workspace = "6", monitor = "DP-3" })
+-- hl.workspace_rule({ workspace = "7", monitor = "DP-3" })
+-- hl.workspace_rule({ workspace = "8", monitor = "DP-3" })
+-- hl.workspace_rule({ workspace = "9", monitor = "DP-3" })
 
 hl.workspace_rule({ workspace = "1", monitor = "DP-3" })
 hl.workspace_rule({ workspace = "2", monitor = "DP-3" })
@@ -488,6 +498,9 @@ hl.bind(mainMod .. " + p", hl.dsp.exec_cmd(home .. "/.scripts/toggle_waybar.sh")
 hl.bind(mainMod .. " + y", hl.dsp.exec_cmd(home .. "/.scripts/config_files.sh"))
 hl.bind(mainMod .. " + t", hl.dsp.exec_cmd(home .. "/.scripts/create_tmp.sh"))
 hl.bind(mainMod .. " + SHIFT + p", hl.dsp.exec_cmd(scriptsDir .. "/pomodoro.sh menu"))
+hl.bind("ALT + SPACE ", hl.dsp.exec_cmd("hex dictation toggle"))
+
+-- === Auto Dication ===
 
 -- autostart
 hl.on("hyprland.start", function()

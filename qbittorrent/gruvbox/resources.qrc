@@ -1,0 +1,25 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+  <qresource prefix="/">
+    <file>stylesheet.qss</file>
+    <file>config.json</file>
+
+    <file>icons/checkbox-unchecked.svg</file>
+    <file>icons/checkbox-checked.svg</file>
+    <file>icons/checkbox-indeterminate.svg</file>
+    <file>icons/checkbox-unchecked-disabled.svg</file>
+    <file>icons/checkbox-checked-disabled.svg</file>
+    <file>icons/checkbox-indeterminate-disabled.svg</file>
+    <file>icons/radio-unchecked.svg</file>
+    <file>icons/radio-checked.svg</file>
+    <file>icons/radio-unchecked-disabled.svg</file>
+    <file>icons/radio-checked-disabled.svg</file>
+    <file>icons/chevron-up.svg</file>
+    <file>icons/chevron-down.svg</file>
+    <file>icons/chevron-left.svg</file>
+    <file>icons/chevron-right.svg</file>
+    <file>icons/chevron-down-disabled.svg</file>
+    <file>icons/tab-close.svg</file>
+    <file>icons/tab-close-hover.svg</file>
+  </qresource>
+</RCC>

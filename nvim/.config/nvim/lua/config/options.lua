@@ -6,7 +6,7 @@ vim.opt.ch = 0
 vim.opt.list = false
 vim.opt.confirm = false
 -- vim.o.clipboard = ""
-vim.o.guifont = "Monaspace Radon:bold,Noto Color Emoji:h10" -- text below applies for VimScript
+vim.o.guifont = "IBM Plex Mono:bold,Noto Color Emoji:h10" -- text below applies for VimScript
 vim.o.undofile = true
 vim.o.mousescroll = "ver:1"
 
@@ -25,3 +25,8 @@ vim.g.neovide_transparency = 0.85
 vim.g.transparency = 0.8
 vim.g.cmdheight = 1
 vim.g.neovide_background_color = "#0A0E14" .. alpha()
+
+vim.diagnostic.config({
+  virtual_lines = false,
+  virtual_text = true,
+})

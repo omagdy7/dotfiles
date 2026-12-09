@@ -239,7 +239,7 @@ function llms() {
 # Interactive cd
 function fcd() {
   local dir
-  dir=$(fd --full-path ~/programming/ --type directory | fzf)
+  dir=$(fd --type d . /mnt/dev/programming/ | fzf)
   if [[ -n $dir ]]; then
       cd "$dir"
   fi
@@ -258,5 +258,3 @@ esac
 # Bind ctrl-r but not up arrow
 eval "$(atuin init zsh --disable-up-arrow)"
 . "/home/omar/.deno/env"
-# Print profiling results
-# zprof

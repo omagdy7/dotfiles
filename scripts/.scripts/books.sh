@@ -28,5 +28,5 @@ choice=$(
 full_path=$(fd -e pdf . "$path" | grep "/$choice$" | head -1)
 
 # Open in zathura fullscreen
-# zathura --mode fullscreen "$full_path"
-QT_QPA_PLATFORM=xcb sioyek "$full_path"
+zathura --mode fullscreen "$full_path"
+# QT_QPA_PLATFORM=xcb sioyek "$full_path"
