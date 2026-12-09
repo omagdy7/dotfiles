@@ -1,0 +1,57 @@
+# Lazygit theme matching Ghostty's "GruvBoxCustom"
+# Palette: bg #0d0e0f · fg #d4be98 · accent #d8a657 · teal #7daea3
+#          green #a9b665 · red #ea6962 · magenta #d3869b · orange #e78a4e
+gui:
+  colorScheme: dark
+
+  theme:
+    activeBorderColor:
+      - '#d8a657'
+      - bold
+    inactiveBorderColor:
+      - '#665c54'
+    searchingActiveBorderColor:
+      - '#e78a4e'
+      - bold
+    optionsTextColor:
+      - '#7daea3'
+
+    # Horizontal selection bar, same as Yazi / Ghostty selection
+    selectedLineFgColor:
+      - '#d4be98'
+      - bold
+    selectedLineBgColor:
+      - '#665c54'
+    inactiveViewSelectedLineBgColor:
+      - '#665c54'
+
+    cherryPickedCommitFgColor:
+      - '#0d0e0f'
+    cherryPickedCommitBgColor:
+      - '#d3869b'
+    markedBaseCommitFgColor:
+      - '#0d0e0f'
+    markedBaseCommitBgColor:
+      - '#d8a657'
+
+    unstagedChangesColor:
+      - '#ea6962'
+    defaultFgColor:
+      - '#d4be98'
+
+    branchColorPatterns:
+      '^main$': '#a9b665'
+      '^master$': '#a9b665'
+      '^develop': '#7daea3'
+      '^feature/': '#d3869b'
+      '^fix/': '#e78a4e'
+      '^release/': '#d8a657'
+
+git:
+  # Delta is the default (and only) diff renderer.
+  # The wrapper keeps delta's styling flags out of lazygit's shell quoting.
+  diffRenderers:
+    - name: delta
+      type: stdinFilter
+      colorArg: always
+      command: /home/omar/.config/lazygit/delta-gruvbox

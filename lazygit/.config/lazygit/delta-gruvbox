@@ -1,0 +1,18 @@
+#!/bin/sh
+# Delta renderer for lazygit, themed to Ghostty's "GruvBoxCustom"
+exec delta \
+	--dark \
+	--paging=never \
+	--line-numbers \
+	--syntax-theme=gruvbox-dark \
+	--minus-style='syntax #2e1c1b' \
+	--minus-emph-style='syntax #4f2928' \
+	--plus-style='syntax #24271c' \
+	--plus-emph-style='syntax #3c4029' \
+	--hunk-header-style='file #d8a657 bold' \
+	--hunk-header-decoration-style='#665c54 box' \
+	--file-style='#7daea3 bold' \
+	--file-decoration-style='#665c54 ul' \
+	--line-numbers-minus-style='#ea6962' \
+	--line-numbers-plus-style='#a9b665' \
+	--line-numbers-zero-style='#928374'

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "catalog": "821a2ec7b6e36a985b66613ac146d494b36dca985147ce54777bfc766e882eb3",
+  "files": {
+    "LICENSE": "a77ac3ae50970a180c620d1dea7cd04bf2d7c7b4791038a119dd1990edd52c18",
+    "catalog.toml": "5357fc4ea81cdc7665dad0b43cad14f80cad8c24c87d741b94a68602f97a7e11",
+    "messages.json": "0e9c845f28f8dfa8f1712d44a8061957dfb4ff80953d61f9d64dd977f9416c8c",
+    "provider.json": "b95996c069f3cc11cedc40884226adc641e159a2fcb37866b99cb2095ddfdf5f",
+    "provider.py": "66ea406b3c2eae1e51f360795486ce8a3a937bc0cf315d84b3274775bce5087c"
+  }
+}
